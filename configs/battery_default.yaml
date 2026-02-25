@@ -1,0 +1,8 @@
+# Battery physical and economic parameters (GridLabs v1)
+power_mw: 100
+energy_mwh: 200
+round_trip_eff: 0.90
+soc_min_mwh: 0
+soc_max_mwh: 200
+timestep_minutes: 15
+cycle_cost_per_mwh: 0.0   # optional degradation proxy

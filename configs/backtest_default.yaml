@@ -1,0 +1,5 @@
+start: "2022-01-01T00:00:00"
+end: "2024-12-31T23:45:00"
+node: "HB_NORTH"
+strategy: "threshold"   # threshold | lookahead | foresight_lp
+timezone: "America/Chicago"

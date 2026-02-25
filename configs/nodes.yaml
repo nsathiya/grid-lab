@@ -1,0 +1,4 @@
+# ERCOT nodes of interest (hub + volatile/congested)
+nodes:
+  - HB_NORTH
+  - HB_HOUSTON
